@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        let age = 20;
+        console.log(age);
+        age = 21;
+        console.log(age);
+
+        const name = "Dara";
+        // name = "Seyha";
+        console.log(name);
+
+        function add(a, b) {
+            return a + b;
+        }
+
+        let result = add(10, 5);
+        console.log(result);
+
+        const minus = (a, b) => a - b;
+
+        result = minus(10, 5);
+        console.log(result);
+
+
+        // Array
+
+        let subjects = ["HTML", "CSS", "Javascript"];
+        console.log(subjects[2]);
+        console.log(subjects.length);
+        subjects[1] = "Tailwind CSS";
+        console.log(subjects[1]);
+        subjects.push("React Js");
+        console.log(subjects);
+        subjects.pop();
+        console.log(subjects);
+
+        // Object
+
+        let student = {
+            id: 1,
+            name: "Dara",
+            score: 90
+        };
+
+        console.log(student.id);
+        console.log(student["name"]);
+        student.name = "Dara Kao";
+        console.log(student.name);
+
+        let student2 = {
+            id: 1,
+            name: "Phearak",
+            address: {
+                city: "PP",
+                country: "Cambodia"
+            },
+            subjects: [
+                "HTML",
+                "CSS",
+                "Javascript"
+            ]
+        };
+
+        console.log(student2.address.city);
+        console.log(student2.address.country);
+        console.log(student2.subjects[1]);
+
+
+        let students = [
+            {id: 1, name: "Dara", score: 90},
+            {id: 2, name: "Kanha", score: 70},
+            {id: 3, name: "Seyha", score: 100}
+        ];
+
+        let studentNames = students.map(student => student.name);
+        console.log(studentNames);
+
+        // let studentName = [];
+        // studentName.push(students[0].name);
+        // studentName.push(students[1].name);
+        // studentName.push(students[2].name);
+        // console.log(studentName);
+
+        const passed = students.filter(student => student.score >= 90);
+        console.log(passed);
+
+        const found = students.find(student => student.id === 1);
+        console.log(found);
+
+
+
+
+
+    </script>
+</body>
+</html>
