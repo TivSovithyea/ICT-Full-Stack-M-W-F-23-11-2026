@@ -3,17 +3,26 @@ import Greeting from './components/Greeting';
 import ButtonExample from './components/ButtonExample';
 import ConditionalRendering from './components/ConditionalRendering';
 import ProductList from './components/ProductList';
+import ControlComponent from './components/ControlComponent';
+import ControlInputWithForm from './components/ControlInputWithForm';
+import CountApp from './components/CountApp';
+import RenderingList from './components/RenderingList';
 
 function App() {
   return (
     <>
-      <div>Hello World</div>
+      {/* <div>Hello World</div>
       <Greeting name="Dara" age="19"/>
       <Greeting name="Pisey" age="25"/>
       <Greeting name="Chan" age="30"/>
       <ButtonExample />
       <ConditionalRendering />
-      <ProductList />
+      <ProductList /> */}
+      <ControlComponent />
+      <ControlInputWithForm />
+      <ConditionalRendering />
+      <CountApp />
+      <RenderingList />
     </>
   )
 }
