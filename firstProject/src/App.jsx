@@ -7,6 +7,9 @@ import ControlComponent from './components/ControlComponent';
 import ControlInputWithForm from './components/ControlInputWithForm';
 import CountApp from './components/CountApp';
 import RenderingList from './components/RenderingList';
+import TodoList from './components/TodoList';
+import MultipleInputWithForm from './components/MultipleInputWithForm';
+import FetchProducts from './components/FetchProducts';
 
 function App() {
   return (
@@ -18,11 +21,15 @@ function App() {
       <ButtonExample />
       <ConditionalRendering />
       <ProductList /> */}
-      <ControlComponent />
+      {/* <ControlComponent />
       <ControlInputWithForm />
       <ConditionalRendering />
       <CountApp />
-      <RenderingList />
+      <RenderingList /> */}
+      {/* <TodoList /> */}
+      {/* <MultipleInputWithForm /> */}
+      {/* <FetchProducts /> */}
+      <CountApp />
     </>
   )
 }

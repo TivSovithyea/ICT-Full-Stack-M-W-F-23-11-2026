@@ -1,8 +1,12 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 
 function CountApp() {
 
     const [count, setCount] = useState(0);
+
+    useEffect(() => {
+      alert(`Count has update the value to ${count}!`);
+    }, [count]);
 
   return (
     <div>
