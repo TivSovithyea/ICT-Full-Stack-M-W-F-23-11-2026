@@ -7,6 +7,7 @@ function MasterLayout() {
         <nav>
             <NavLink to="/">Home</NavLink>
             <NavLink style={{marginLeft: "15px"}} to="/about">About</NavLink>
+            <NavLink style={{marginLeft: "15px"}} to="/posts">List Post</NavLink>
         </nav>
         <main>
             <Outlet />

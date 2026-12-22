@@ -4,6 +4,8 @@ import Home from './Pages/Home';
 import About from './Pages/About';
 import MasterLayout from './components/MasterLayout';
 import NotFound from './pages/NotFound';
+import Post from './pages/Post';
+import PostDetail from './pages/PostDetail';
 
 function App() {
   return (
@@ -14,6 +16,8 @@ function App() {
             <Route path='/' element={<Home />}></Route>
             <Route path='/about' element={<About />}></Route>
             <Route path='*' element={<NotFound />}></Route>
+            <Route path='/posts' element={<Post />}></Route>
+            <Route path="/posts/:id" element={<PostDetail />}></Route>
           </Route>
         </Routes>
       </BrowserRouter>
