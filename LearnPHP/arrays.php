@@ -60,4 +60,22 @@
         $total = $total + $subtotal;
     }
 
-    echo "The total price is " . $total . "KHR";
+    // echo "The total price is " . $total . "KHR";
+
+    $names = array_column($carts, 'name');
+
+    var_dump($names);
+
+    echo count($carts);
+
+    $prices = array_column($carts, 'price');
+
+    var_dump($prices);
+
+    echo PHP_EOL;
+
+    echo array_sum($prices);
+
+    // $names = array_column($carts, 'name');
+
+    echo implode(", ", $names);
